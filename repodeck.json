@@ -1,0 +1,173 @@
+{
+  "title": "RepoDeck",
+  "base": "https://themaptable-prog.github.io/",
+  "owner": "",
+  "items": [
+    {
+      "repo": "PuckRiot",
+      "name": "",
+      "branch": "",
+      "thumb": "PuckRiot.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "TableClash",
+      "name": "",
+      "branch": "",
+      "thumb": "TableClash.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "Mazey",
+      "name": "",
+      "branch": "",
+      "thumb": "Mazy.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "BBsBattleBoats",
+      "name": "",
+      "branch": "",
+      "thumb": "BBsBBs.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "TrackNTraceN",
+      "name": "",
+      "branch": "",
+      "thumb": "TrackNTraceN.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "Notely",
+      "name": "",
+      "branch": "",
+      "thumb": "Notely.png",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "WheelSpinner",
+      "name": "",
+      "branch": "",
+      "thumb": "WheelSpinner.png",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "DreamBlob",
+      "name": "",
+      "branch": "",
+      "thumb": "DreamBlob.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "Squircle",
+      "name": "",
+      "branch": "",
+      "thumb": "Squircle.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "DuelDoc",
+      "name": "",
+      "branch": "",
+      "thumb": "DuelDoc.png",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "Jabbity",
+      "name": "",
+      "branch": "",
+      "thumb": "Jabbity.png",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "BlockKnock",
+      "name": "",
+      "branch": "",
+      "thumb": "BlockKnock.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "TierListMaker",
+      "name": "",
+      "branch": "",
+      "thumb": "TierListMaker.png",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "SealSlipStream",
+      "name": "",
+      "branch": "",
+      "thumb": "SealSlipStream.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    },
+    {
+      "repo": "RepoDeck",
+      "name": "",
+      "branch": "",
+      "thumb": "",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-28T13:27:42Z",
+      "commitMessage": "thumbnail"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Games",
+      "slug": "games",
+      "collapsed": false
+    },
+    {
+      "name": "Tools",
+      "slug": "tools",
+      "collapsed": false
+    }
+  ],
+  "defaultGroup": "all",
+  "defaultView": "grid",
+  "defaultSort": "az",
+  "schemaVersion": 1
+}
