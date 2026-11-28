@@ -20,7 +20,7 @@
       "thumb": "TableClash.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:27:05Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -30,7 +30,7 @@
       "thumb": "Mazy.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:27:21Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -40,17 +40,17 @@
       "thumb": "BBsBBs.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:27:53Z",
       "commitMessage": "thumbnail"
     },
     {
       "repo": "TrackNTraceN",
       "name": "",
       "branch": "",
-      "thumb": "TrackNTraceN.png",
+      "thumb": "TracknTracen.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:28:09Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -60,7 +60,7 @@
       "thumb": "Notely.png",
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:28:17Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -70,7 +70,7 @@
       "thumb": "WheelSpinner.png",
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:28:27Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -80,7 +80,7 @@
       "thumb": "DreamBlob.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:28:36Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -90,17 +90,17 @@
       "thumb": "Squircle.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:28:46Z",
       "commitMessage": "thumbnail"
     },
     {
       "repo": "DuelDoc",
       "name": "",
       "branch": "",
-      "thumb": "DuelDoc.png",
+      "thumb": "DualDoc.png",
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:28:56Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -110,7 +110,7 @@
       "thumb": "Jabbity.png",
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:29:07Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -120,7 +120,7 @@
       "thumb": "BlockKnock.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:29:17Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -130,17 +130,17 @@
       "thumb": "TierListMaker.png",
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:29:27Z",
       "commitMessage": "thumbnail"
     },
     {
       "repo": "SealSlipStream",
       "name": "",
       "branch": "",
-      "thumb": "SealSlipStream.png",
+      "thumb": "SuperSealSlipStream.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
+      "commitDate": "2026-11-28T13:29:41Z",
       "commitMessage": "thumbnail"
     },
     {
@@ -150,8 +150,8 @@
       "thumb": "",
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:42Z",
-      "commitMessage": "thumbnail"
+      "commitDate": "2026-11-28T14:36:46Z",
+      "commitMessage": "v0.04"
     }
   ],
   "groups": [
