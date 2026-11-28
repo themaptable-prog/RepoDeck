@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "title": "RepoDeck",
+  "base": "https://username.github.io/",
+  "owner": "",
+  "groups": [
+    {
+      "name": "Games",
+      "slug": "games",
+      "collapsed": false
+    },
+    {
+      "name": "Tools",
+      "slug": "tools",
+      "collapsed": false
+    }
+  ],
+  "defaultGroup": "all",
+  "defaultView": "grid",
+  "defaultSort": "az",
+  "items": []
+}
