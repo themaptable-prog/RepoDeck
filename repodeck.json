@@ -166,6 +166,16 @@
       "branch": "",
       "thumb": "Jaypegga.png",
       "group": "tools"
+    },
+    {
+      "repo": "BestStore",
+      "name": "",
+      "branch": "",
+      "thumb": "BestStore.png",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-29T13:59:32Z",
+      "commitMessage": "BestStore.png"
     }
   ],
   "groups": [
