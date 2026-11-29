@@ -152,6 +152,13 @@
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T14:36:46Z",
       "commitMessage": "v0.04"
+    },
+    {
+      "repo": "Finga",
+      "name": "",
+      "branch": "",
+      "thumb": "Finga.png",
+      "group": "games"
     }
   ],
   "groups": [
