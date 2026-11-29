@@ -159,6 +159,13 @@
       "branch": "",
       "thumb": "Finga.png",
       "group": "games"
+    },
+    {
+      "repo": "Jaypegga",
+      "name": "",
+      "branch": "",
+      "thumb": "Jaypegga.png",
+      "group": "tools"
     }
   ],
   "groups": [
