@@ -186,6 +186,13 @@
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-29T15:33:26Z",
       "commitMessage": "BurnAfterView.png"
+    },
+    {
+      "repo": "DragnRule",
+      "name": "",
+      "branch": "",
+      "thumb": "DrangRule.png",
+      "group": "games"
     }
   ],
   "groups": [
