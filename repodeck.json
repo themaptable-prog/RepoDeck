@@ -191,8 +191,11 @@
       "repo": "DragnRule",
       "name": "",
       "branch": "",
-      "thumb": "DrangRule.png",
-      "group": "games"
+      "thumb": "DragnRule_thumb.png",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-30T13:18:37Z",
+      "commitMessage": "v0.02"
     }
   ],
   "groups": [
