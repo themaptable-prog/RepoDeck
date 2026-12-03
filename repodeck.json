@@ -58,20 +58,20 @@
       "name": "",
       "branch": "",
       "thumb": "Notely.png",
-      "group": "tools",
-      "resolvedOwner": "themaptable-prog",
+      "group": "funtools",
       "commitDate": "2026-11-28T13:28:17Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "resolvedOwner": "themaptable-prog"
     },
     {
       "repo": "WheelSpinner",
       "name": "",
       "branch": "",
       "thumb": "WheelSpinner.png",
-      "group": "tools",
-      "resolvedOwner": "themaptable-prog",
+      "group": "funtools",
       "commitDate": "2026-11-28T13:28:27Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "resolvedOwner": "themaptable-prog"
     },
     {
       "repo": "DreamBlob",
@@ -128,10 +128,10 @@
       "name": "",
       "branch": "",
       "thumb": "TierListMaker.png",
-      "group": "tools",
-      "resolvedOwner": "themaptable-prog",
+      "group": "funtools",
       "commitDate": "2026-11-28T13:29:27Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "resolvedOwner": "themaptable-prog"
     },
     {
       "repo": "SealSlipStream",
@@ -158,7 +158,7 @@
       "name": "",
       "branch": "",
       "thumb": "Finga.png",
-      "group": "tools"
+      "group": "funtools"
     },
     {
       "repo": "Jaypegga",
@@ -212,6 +212,11 @@
     {
       "name": "Games",
       "slug": "games",
+      "collapsed": false
+    },
+    {
+      "name": "Fun Tools",
+      "slug": "funtools",
       "collapsed": false
     },
     {
