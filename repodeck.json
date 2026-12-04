@@ -202,10 +202,10 @@
       "name": "",
       "branch": "",
       "thumb": "DragnDelve_thumb.png",
-      "group": "",
+      "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-12-01T12:10:38Z",
-      "commitMessage": "v0.01"
+      "commitDate": "2026-12-03T22:31:49Z",
+      "commitMessage": "v0.1.8"
     }
   ],
   "groups": [
