@@ -206,6 +206,17 @@
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-03T22:31:49Z",
       "commitMessage": "v0.1.8"
+    },
+    {
+      "repo": "BottonBox",
+      "name": "",
+      "branch": "",
+      "thumb": "BottonBox-thumbs.png",
+      "page": "",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-12-05T00:51:43Z",
+      "commitMessage": "Total covert art"
     }
   ],
   "groups": [
