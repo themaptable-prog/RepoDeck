@@ -217,6 +217,17 @@
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-05T00:51:43Z",
       "commitMessage": "Total covert art"
+    },
+    {
+      "repo": "SVGer",
+      "name": "",
+      "branch": "",
+      "thumb": "SVGer_thumb.png",
+      "page": "",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-12-12T12:07:41Z",
+      "commitMessage": "SVGer_thumbs.png"
     }
   ],
   "groups": [
