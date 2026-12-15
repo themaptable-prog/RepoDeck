@@ -228,6 +228,17 @@
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-12T12:07:41Z",
       "commitMessage": "SVGer_thumbs.png"
+    },
+    {
+      "repo": "GolfIck",
+      "name": "",
+      "branch": "",
+      "thumb": "file_0000000004448211883a73eb7c418bdf.jpg",
+      "page": "",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-12-15T09:01:13Z",
+      "commitMessage": "v0.01"
     }
   ],
   "groups": [
