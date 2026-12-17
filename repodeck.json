@@ -228,6 +228,17 @@
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-17T06:21:45Z",
       "commitMessage": "cover.jpg"
+    },
+    {
+      "repo": "MarbleWorld",
+      "name": "",
+      "branch": "",
+      "thumb": "marble-world-cover.png",
+      "page": "",
+      "group": "",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-12-17T09:42:29Z",
+      "commitMessage": "v0.08"
     }
   ],
   "groups": [
