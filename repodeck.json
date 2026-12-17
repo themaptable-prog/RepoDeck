@@ -235,10 +235,10 @@
       "branch": "",
       "thumb": "marble-world-cover.png",
       "page": "",
-      "group": "",
-      "resolvedOwner": "themaptable-prog",
+      "group": "games",
       "commitDate": "2026-12-17T09:42:29Z",
-      "commitMessage": "v0.08"
+      "commitMessage": "v0.08",
+      "resolvedOwner": "themaptable-prog"
     }
   ],
   "groups": [
