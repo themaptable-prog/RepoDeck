@@ -239,6 +239,17 @@
       "commitDate": "2026-12-17T09:42:29Z",
       "commitMessage": "v0.08",
       "resolvedOwner": "themaptable-prog"
+    },
+    {
+      "repo": "Fusideo",
+      "name": "",
+      "branch": "",
+      "thumb": "Fusideo-Cover.png",
+      "page": "",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-12-18T19:01:05Z",
+      "commitMessage": "v0.01"
     }
   ],
   "groups": [
