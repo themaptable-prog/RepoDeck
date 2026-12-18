@@ -20,8 +20,8 @@
       "thumb": "TableClash.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:27:05Z",
-      "commitMessage": "thumbnail"
+      "commitDate": "2026-11-28T23:32:06Z",
+      "commitMessage": "v0.06"
     },
     {
       "repo": "Mazey",
@@ -80,8 +80,8 @@
       "thumb": "DreamBlob.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T13:28:36Z",
-      "commitMessage": "thumbnail"
+      "commitDate": "2026-12-06T19:19:46Z",
+      "commitMessage": "v0.05"
     },
     {
       "repo": "Squircle",
@@ -150,22 +150,28 @@
       "thumb": "",
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-28T14:36:46Z",
-      "commitMessage": "v0.04"
+      "commitDate": "2026-12-18T19:08:07Z",
+      "commitMessage": "repodeck.json"
     },
     {
       "repo": "Finga",
       "name": "",
       "branch": "",
       "thumb": "Finga.png",
-      "group": "funtools"
+      "group": "funtools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-29T10:07:10Z",
+      "commitMessage": "Finga.png"
     },
     {
       "repo": "Jaypegga",
       "name": "",
       "branch": "",
       "thumb": "Jaypegga.png",
-      "group": "tools"
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-11-29T10:07:44Z",
+      "commitMessage": "Jaypegga.png"
     },
     {
       "repo": "BestStore",
@@ -174,8 +180,8 @@
       "thumb": "BestStore.png",
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-29T13:59:32Z",
-      "commitMessage": "BestStore.png"
+      "commitDate": "2026-11-30T03:48:23Z",
+      "commitMessage": "v0.10 testupdated"
     },
     {
       "repo": "BurnAfterView",
@@ -194,8 +200,8 @@
       "thumb": "DragnRule_thumb.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-11-30T13:18:37Z",
-      "commitMessage": "v0.02"
+      "commitDate": "2026-12-01T13:28:17Z",
+      "commitMessage": "v0.07"
     },
     {
       "repo": "DragnDelve",
@@ -204,8 +210,8 @@
       "thumb": "DragnDelve_thumb.png",
       "group": "games",
       "resolvedOwner": "themaptable-prog",
-      "commitDate": "2026-12-03T22:31:49Z",
-      "commitMessage": "v0.1.8"
+      "commitDate": "2026-12-07T12:28:54Z",
+      "commitMessage": "v0.1.12"
     },
     {
       "repo": "BottonBox",
@@ -249,6 +255,17 @@
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-18T19:01:05Z",
+      "commitMessage": "v0.01"
+    },
+    {
+      "repo": "Explorey",
+      "name": "",
+      "branch": "",
+      "thumb": "",
+      "page": "",
+      "group": "games",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-12-18T19:40:37Z",
       "commitMessage": "v0.01"
     }
   ],
