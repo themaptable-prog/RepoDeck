@@ -289,6 +289,28 @@
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-19T22:17:53Z",
       "commitMessage": "v0.01"
+    },
+    {
+      "repo": "Golfick",
+      "name": "",
+      "branch": "",
+      "thumb": "file_0000000004448211883a73eb7c418bdf.jpg",
+      "page": "",
+      "group": "games",
+      "commitDate": "2026-12-15T15:00:49Z",
+      "commitMessage": "v0.03",
+      "resolvedOwner": "themaptable-prog"
+    },
+    {
+      "repo": "SVGer",
+      "name": "",
+      "branch": "",
+      "thumb": "SVGer_thumb.png",
+      "page": "",
+      "group": "tools",
+      "resolvedOwner": "themaptable-prog",
+      "commitDate": "2026-12-12T15:26:48Z",
+      "commitMessage": "v3.0.2"
     }
   ],
   "groups": [
