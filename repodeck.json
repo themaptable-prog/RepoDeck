@@ -333,6 +333,14 @@
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-25T18:40:16Z",
       "commitMessage": "v2026.12.26.1"
+    },
+    {
+      "repo": "Worldavourous",
+      "name": "",
+      "branch": "",
+      "thumb": "",
+      "page": "",
+      "group": "rpg"
     }
   ],
   "groups": [
@@ -349,6 +357,11 @@
     {
       "name": "Tools",
       "slug": "tools",
+      "collapsed": false
+    },
+    {
+      "name": "RPG",
+      "slug": "rpg",
       "collapsed": false
     }
   ],
