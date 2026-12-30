@@ -362,6 +362,14 @@
       "thumb": "https://raw.githubusercontent.com/themaptable-prog/Worldavourous/main/docs/art/cover.png",
       "page": "",
       "group": "rpg"
+    },
+    {
+      "repo": "wheresitgo",
+      "name": "wheresitgo",
+      "branch": "",
+      "thumb": "cover.png",
+      "page": "",
+      "group": "tools"
     }
   ],
   "groups": [
