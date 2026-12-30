@@ -11,7 +11,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:27:42Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "TableClash",
@@ -21,7 +22,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T23:32:06Z",
-      "commitMessage": "v0.06"
+      "commitMessage": "v0.06",
+      "page": ""
     },
     {
       "repo": "Mazey",
@@ -31,7 +33,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:27:21Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "BBsBattleBoats",
@@ -41,7 +44,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:27:53Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "TrackNTraceN",
@@ -51,7 +55,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:28:09Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "Notely",
@@ -61,7 +66,8 @@
       "group": "funtools",
       "commitDate": "2026-11-28T13:28:17Z",
       "commitMessage": "thumbnail",
-      "resolvedOwner": "themaptable-prog"
+      "resolvedOwner": "themaptable-prog",
+      "page": ""
     },
     {
       "repo": "WheelSpinner",
@@ -71,7 +77,8 @@
       "group": "funtools",
       "commitDate": "2026-11-28T13:28:27Z",
       "commitMessage": "thumbnail",
-      "resolvedOwner": "themaptable-prog"
+      "resolvedOwner": "themaptable-prog",
+      "page": ""
     },
     {
       "repo": "DreamBlob",
@@ -81,7 +88,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-06T19:19:46Z",
-      "commitMessage": "v0.05"
+      "commitMessage": "v0.05",
+      "page": ""
     },
     {
       "repo": "Squircle",
@@ -91,7 +99,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:28:46Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "DuelDoc",
@@ -101,7 +110,8 @@
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:28:56Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "Jabbity",
@@ -111,7 +121,8 @@
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:29:07Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "BlockKnock",
@@ -121,7 +132,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:29:17Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "TierListMaker",
@@ -131,7 +143,8 @@
       "group": "funtools",
       "commitDate": "2026-11-28T13:29:27Z",
       "commitMessage": "thumbnail",
-      "resolvedOwner": "themaptable-prog"
+      "resolvedOwner": "themaptable-prog",
+      "page": ""
     },
     {
       "repo": "SealSlipStream",
@@ -141,7 +154,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-28T13:29:41Z",
-      "commitMessage": "thumbnail"
+      "commitMessage": "thumbnail",
+      "page": ""
     },
     {
       "repo": "RepoDeck",
@@ -151,7 +165,8 @@
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-18T19:08:07Z",
-      "commitMessage": "repodeck.json"
+      "commitMessage": "repodeck.json",
+      "page": ""
     },
     {
       "repo": "Finga",
@@ -161,7 +176,8 @@
       "group": "funtools",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-29T10:07:10Z",
-      "commitMessage": "Finga.png"
+      "commitMessage": "Finga.png",
+      "page": ""
     },
     {
       "repo": "Jaypegga",
@@ -171,7 +187,8 @@
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-29T10:07:44Z",
-      "commitMessage": "Jaypegga.png"
+      "commitMessage": "Jaypegga.png",
+      "page": ""
     },
     {
       "repo": "BestStore",
@@ -181,7 +198,8 @@
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-30T03:48:23Z",
-      "commitMessage": "v0.10 testupdated"
+      "commitMessage": "v0.10 testupdated",
+      "page": ""
     },
     {
       "repo": "BurnAfterView",
@@ -191,7 +209,8 @@
       "group": "tools",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-11-29T15:33:26Z",
-      "commitMessage": "BurnAfterView.png"
+      "commitMessage": "BurnAfterView.png",
+      "page": ""
     },
     {
       "repo": "DragnRule",
@@ -201,7 +220,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-01T13:28:17Z",
-      "commitMessage": "v0.07"
+      "commitMessage": "v0.07",
+      "page": ""
     },
     {
       "repo": "DragnDelve",
@@ -211,7 +231,8 @@
       "group": "games",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-07T12:28:54Z",
-      "commitMessage": "v0.1.12"
+      "commitMessage": "v0.1.12",
+      "page": ""
     },
     {
       "repo": "BottonBox",
@@ -318,7 +339,7 @@
       "branch": "",
       "thumb": "",
       "page": "",
-      "group": "games",
+      "group": "rpg",
       "resolvedOwner": "themaptable-prog",
       "commitDate": "2026-12-21T15:03:33Z",
       "commitMessage": "v2026.12.22.1"
@@ -338,7 +359,7 @@
       "repo": "Worldavourous",
       "name": "",
       "branch": "",
-      "thumb": "",
+      "thumb": "https://raw.githubusercontent.com/themaptable-prog/Worldavourous/main/docs/art/cover.png",
       "page": "",
       "group": "rpg"
     }
