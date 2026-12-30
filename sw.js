@@ -1,6 +1,6 @@
 'use strict';
 // Scoped to this installation folder, never to sibling GitHub Pages projects.
-const VERSION='2026.12.30.1';
+const VERSION='2026.12.30.2';
 const ROOT=new URL(self.registration.scope);
 const KEY='repodeck:'+ROOT.pathname+':';
 const SHELL=KEY+'shell:'+VERSION,DATA=KEY+'data:v1',COVERS=KEY+'covers:v1';
