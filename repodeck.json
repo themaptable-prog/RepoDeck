@@ -312,15 +312,12 @@
       "commitMessage": "v0.01"
     },
     {
-      "repo": "Golfick",
+      "repo": "GolfIck",
       "name": "",
       "branch": "",
       "thumb": "file_0000000004448211883a73eb7c418bdf.jpg",
       "page": "",
-      "group": "games",
-      "commitDate": "2026-12-15T15:00:49Z",
-      "commitMessage": "v0.03",
-      "resolvedOwner": "themaptable-prog"
+      "group": "games"
     },
     {
       "repo": "SVGer",
